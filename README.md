@@ -30,7 +30,7 @@ All data exploration, model training, experimental verification, and analytical 
 
 ### Link to the Project Notebooks<br>
 - [Link to Project Folder on Google Drive](https://drive.google.com/drive/folders/1hnkn40kSAEzRoEDgLnbZrpWE6z1R1u4q?usp=drive_link)<br>
-- [Project 1 Chapter 1: Machine Learning Review]([https://link-1](https://drive.google.com/file/d/13l-Hpos_c3SIfip1ZVo8QJg_5CorwApm/view?usp=sharing)<br>
+- [Project 1 Chapter 1: Machine Learning Review](https://drive.google.com/file/d/13l-Hpos_c3SIfip1ZVo8QJg_5CorwApm/view?usp=sharing)<br>
 - [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1LHErT0Yj3aQofxex3TK6njU2TlrN6dlQ?usp=sharing#scrollTo=PHRVgr2cazoa)<br>
 - [Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1MjiZ_qXS3rJ03JtXem1P3dd-NtdzMx2t?usp=sharing)<br>
 - [Project 4 Chapter 6: Decision Trees](https://colab.research.google.com/drive/1lCbbEEQeDjF03GizoIw_6tdit9fF3HYc?usp=sharing)<br>
