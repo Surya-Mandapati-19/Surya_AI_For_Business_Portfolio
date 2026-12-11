@@ -33,7 +33,7 @@ All data exploration, model training, experimental verification, and analytical 
 - [Project 1 Chapter 1: Machine Learning Review](https://link-1)<br>
 - [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1LHErT0Yj3aQofxex3TK6njU2TlrN6dlQ?usp=sharing#scrollTo=PHRVgr2cazoa)<br>
 - [Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1MjiZ_qXS3rJ03JtXem1P3dd-NtdzMx2t?usp=sharing)<br>
-- [Project 4 Chapter 6: Decision Trees]([https://link-4](https://colab.research.google.com/drive/1lCbbEEQeDjF03GizoIw_6tdit9fF3HYc?usp=sharing)<br>
-- [Project 5 Chapter 8: Dimensionality Reduction]([https://link-5](https://colab.research.google.com/drive/1cshz-_uOKFaQvBNqdT7Cy9DdJZXlNZVa?usp=sharing)<br>
-- [Project 6 Chapter 10: Artificial Neural Networks]([https://link-6](https://colab.research.google.com/drive/1GT4E2EmuH9U99O_YdEcJNwEAIQhjIbxA?usp=sharing)<br>
-- [Project 7 Chapter 16: Natural Language Processing]([https://link-7](https://colab.research.google.com/drive/10hLNZqg1ESHkMRRNLo3ZfWSPpmgXeJHF?usp=sharing)<br>
+- [Project 4 Chapter 6: Decision Trees](https://colab.research.google.com/drive/1lCbbEEQeDjF03GizoIw_6tdit9fF3HYc?usp=sharing)<br>
+- [Project 5 Chapter 8: Dimensionality Reduction](https://colab.research.google.com/drive/1cshz-_uOKFaQvBNqdT7Cy9DdJZXlNZVa?usp=sharing)<br>
+- [Project 6 Chapter 10: Artificial Neural Networks](https://colab.research.google.com/drive/1GT4E2EmuH9U99O_YdEcJNwEAIQhjIbxA?usp=sharing)<br>
+- [Project 7 Chapter 16: Natural Language Processing](https://colab.research.google.com/drive/10hLNZqg1ESHkMRRNLo3ZfWSPpmgXeJHF?usp=sharing)<br>
