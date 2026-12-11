@@ -1,2 +1,39 @@
-# Surya_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
+# Applied AI Solutions for Business and Technology<br>
+**Venkata Surya Narayana Raju Mandapati**<br>
+*CIS 5523 – Applied Artificial Intelligence for Business | Southwest Baptist University*<br>
+
+---
+
+### Reflection<br>
+Throughout the seven applied modules in this course, I progressed from foundational machine learning review and classical supervised models (Classification, Support Vector Machines, and Decision Trees) to unsupervised Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing.<br>
+Across these hands-on implementations, I strengthened practical skills in end-to-end data preprocessing, feature scaling, hyperparameter tuning, cross-validation, model evaluation, and translating technical metrics into clear visualizations.<br>
+Working through diverse datasets and problem formulations directly mirrors real-world enterprise machine learning workflows, preparing me to select appropriate model architectures, diagnose bias-variance trade-offs, and deploy reliable data-driven solutions in business environments.<br>
+
+---
+
+### AI Statement<br>
+Generative AI tools were used responsibly as a supplementary learning and coding assistant throughout these modules—primarily to clarify conceptual trade-offs across algorithms, troubleshoot syntax or library errors in Python notebooks, and refine code documentation and formatting.<br>
+All data exploration, model training, experimental verification, and analytical interpretations were executed and validated independently to ensure academic integrity and full comprehension of every deliverable.<br>
+
+---
+
+### Projects Completed in This Course<br>
+- Project 1 Chapter 1: Machine Learning Review<br>
+- Project 2 Chapter 3: Classification<br>
+- Project 3 Chapter 5: Support Vector Machines<br>
+- Project 4 Chapter 6: Decision Trees<br>
+- Project 5 Chapter 8: Dimensionality Reduction<br>
+- Project 6 Chapter 10: Artificial Neural Networks<br>
+- Project 7 Chapter 16: Natural Language Processing<br>
+
+---
+
+### Link to the Project Notebooks<br>
+- [Link to Project Folder on Google Drive](https://link-to-google-drive-folder)<br>
+- [Project 1 Chapter 1: Machine Learning Review](https://link-1)<br>
+- [Project 2 Chapter 3: Classification](https://link-2)<br>
+- [Project 3 Chapter 5: Support Vector Machines](https://link-3)<br>
+- [Project 4 Chapter 6: Decision Trees](https://link-4)<br>
+- [Project 5 Chapter 8: Dimensionality Reduction](https://link-5)<br>
+- [Project 6 Chapter 10: Artificial Neural Networks](https://link-6)<br>
+- [Project 7 Chapter 16: Natural Language Processing](https://link-7)<br>
